@@ -1,0 +1,2 @@
+# Filled in Lesson 6 (Python and pytest setup).
+# Planned: pytest, ragas, deepeval
