@@ -1,2 +1,2 @@
-# Filled in Lesson 6 (Python and pytest setup).
-# Planned: pytest, ragas, deepeval
+pytest>=8.0
+# Lesson 11 adds: ragas, deepeval (need an LLM API key)

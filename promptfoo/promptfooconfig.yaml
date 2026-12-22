@@ -1,0 +1,19 @@
+# promptfoo eval config (Lesson 13). Run: npx promptfoo eval
+description: RAG answer quality gate
+prompts:
+  - "Answer using only this context: {{context}}\nQuestion: {{question}}"
+providers:
+  - openai:gpt-4o-mini
+tests:
+  - vars:
+      context: "Employees get 20 days of paid leave per year."
+      question: "How many days of paid leave do employees get?"
+    assert:
+      - type: contains
+        value: "20 days"
+  - vars:
+      context: "Employees get 20 days of paid leave per year."
+      question: "What is the capital of France?"
+    assert:
+      - type: contains
+        value: "I do not know"

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "hr-leave",
+    "text": "Employees get 20 days of paid leave per year. Leave must be approved by the manager two weeks in advance."
+  },
+  {
+    "id": "hr-remote",
+    "text": "Employees may work from home two days per week. Remote work days must be recorded in the HR portal."
+  },
+  {
+    "id": "it-password",
+    "text": "Passwords must be at least 12 characters and must be changed every 90 days."
+  },
+  {
+    "id": "it-laptop",
+    "text": "A replacement laptop is provided every three years. Report a broken laptop to IT support."
+  },
+  {
+    "id": "travel",
+    "text": "Business travel must be booked through the company travel desk at least seven days before departure."
+  }
+]

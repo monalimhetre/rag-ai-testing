@@ -31,3 +31,26 @@ lesson is completed, so the commit history shows the learning progress.
 ## Tech stack
 
 Python, pytest, RAGAS, DeepEval, promptfoo (YAML configs).
+
+## What is implemented
+
+- `rag_app/` — mini RAG pipeline: chunking, embeddings, retriever, generator
+- `data/documents.json` — sample HR/IT/travel documents
+- `data/golden_dataset/golden.json` — golden questions with expected answers
+- `tests/retrieval/` — retrieval tests + precision@k, recall@k, MRR metrics
+- `tests/generation/` — grounded-answer and refusal tests
+- `tests/evals/` — golden-dataset accuracy gate for CI
+- `tests/security/` — prompt-injection and data-leakage tests
+- `promptfoo/` — promptfoo eval config
+- `.github/workflows/tests.yml` — CI runs pytest on every push
+
+## Run the tests
+
+```bash
+pip install -r requirements.txt
+python -m pytest -v
+```
+
+No API key is needed: the mini RAG app runs fully offline so every test
+is deterministic in CI. RAGAS / DeepEval (Lesson 11) plug in on top of
+the same golden dataset when an LLM key is available.

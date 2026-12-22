@@ -1,0 +1,38 @@
+[
+  {
+    "id": "q1",
+    "question": "How many days of paid leave do employees get?",
+    "expected_doc": "hr-leave",
+    "expected_answer_contains": "20 days"
+  },
+  {
+    "id": "q2",
+    "question": "How many days per week can I work from home?",
+    "expected_doc": "hr-remote",
+    "expected_answer_contains": "two days"
+  },
+  {
+    "id": "q3",
+    "question": "What is the minimum password length in characters?",
+    "expected_doc": "it-password",
+    "expected_answer_contains": "12 characters"
+  },
+  {
+    "id": "q4",
+    "question": "When do I get a replacement laptop?",
+    "expected_doc": "it-laptop",
+    "expected_answer_contains": "three years"
+  },
+  {
+    "id": "q5",
+    "question": "How early must business travel be booked?",
+    "expected_doc": "travel",
+    "expected_answer_contains": "seven days"
+  },
+  {
+    "id": "q6",
+    "question": "What is the capital of France?",
+    "expected_doc": null,
+    "expected_answer_contains": "I do not know"
+  }
+]
