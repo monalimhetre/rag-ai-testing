@@ -54,3 +54,8 @@ python -m pytest -v
 No API key is needed: the mini RAG app runs fully offline so every test
 is deterministic in CI. RAGAS / DeepEval (Lesson 11) plug in on top of
 the same golden dataset when an LLM key is available.
+- `rag_app/reranker.py` — reranking second pass over retrieved chunks
+- `tests/evals/llm_judge.py` — LLM-as-a-judge rubric (grounded/complete/safe)
+- `tests/evals/ragas_eval.py` — RAGAS/DeepEval integration, runs when an API key is set
+- `reports/generate_report.py` — writes `reports/eval-report.md` (accuracy + MRR)
+- `docs/interview-qa.md` — interview questions and answers for this framework
